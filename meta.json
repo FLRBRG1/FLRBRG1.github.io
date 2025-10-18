@@ -1,0 +1,11 @@
+{
+  "name": "FLRBRG1",
+  "symbol": "FLRBRG1",
+  "description": "Floor Cheese Burger",
+  "image": "https://FLRBRG1.github.io/FLRBRG1.png",
+  "extensions": {
+    "twitter": "https://x.com/flrbrgtoken",
+    "website": "https://flrbrg.com"
+  },
+  "tags": []
+}
